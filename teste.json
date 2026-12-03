@@ -1,0 +1,115 @@
+{
+	"id":762607,
+	"co_participante_visita":45065,
+	"co_visita_procedimento":351706,
+	"co_protocolo_procedimento":8088,
+	"data_executada":"2026-11-25T00:00:00.000Z",
+	"valor_previsto":"0.00",
+	"valor_pago":null,	
+	"data_pagamento_prevista":null,
+	"data_pagamento_realizada":null,
+	"data_monitorada":null,
+	"status_distribuicao":null,
+	"opcional":null,
+	"observacoes":null,
+	"codigo_procedimento":null,
+	"co_nota_fiscal":null,
+	"co_externo":null,
+	"custo":"700.00",
+	"cotacao":null,
+	"valor_real":null,
+	"user_id_log":null,
+	"deleted":0,
+	"origem_deleted":null,
+	"nao_realizado":0,
+	"dados_participante_visita_procedimento_executor":[{
+		"id":18835,
+		"co_participante_visita_procedimento":762607,
+		"executor":4429,
+		"data_realizada":"2026-11-25",
+		"data_previsto_pagamento":null,
+		"data_realizado_pagamento":null,
+		"valor":"-700",
+		"valor_total_procedimento":"0.00",
+		"co_nota_fiscal":null,
+		"co_externo":null,
+		"observacoes":null,
+		"descricao":null,
+		"co_objeto":null,
+		"tipo_objeto":null,
+		"user_id_log":null,
+		"deleted":0,
+		"origem_deleted":null,
+		"dados_pessoa_executor":{
+			"id":4429,
+			"ds_nome":"Dr. Igor Marijuschkin"
+			}
+		}],
+	"dados_participante_visita":{
+		"id":45065,
+		"nome_tarefa":"Visita de Seleção (VS)",
+		"dados_participante":{
+			"id":3692,
+			"co_protocolo":2522,
+			"id_participante":"04-005",
+			"id_instituicao":"04",
+			"co_voluntario":3705,
+			"co_status_gn":540,
+			"dados_voluntario":{
+				"id":3705,
+				"iniciais":"J.A.S",
+				"co_externo":null
+			},
+			"dados_status_participante":{
+				"id":540,
+				"ds_descricao":"Triagem"
+			}
+		}
+	}, 
+	"dados_visita_procedimento":{
+		"id":351706
+	}, 
+	"dados_protocolo_procedimento":{
+		"id":8088, 
+		"co_protocolo":2522,
+		"co_procedimento":null, 
+		"valor":"0.00", 
+		"observacoes":"", 
+		"nome_procedimento_estudo":"Consulta medica", 
+		"responsavel_padrao":null, 
+		"replicar_para_participantes":null, 
+		"ordem":28, 
+		"custo_no_protocolo":null, 
+		"disponibilidade":0, 
+		"co_externo":null, 
+		"codigo_procedimento":null, 
+		"user_id_log":null, 
+		"dados_protocolo":{
+			"id":2522, 
+			"apelido_protocolo":"Etori-Trama (AD001PL-25001)", 
+			"co_coordenador":3662, 
+			"co_centro":4, 
+			"dados_coordenador":{
+				"id":3662, 
+				"ds_nome":"Yasmin Gondim"
+			}, 
+			"dados_centro":{
+				"id":4, 
+				"descricao":"Santa Casa de Santos"
+			}, 
+			"dados_financeiro":{
+				"co_protocolo_financeiro":2515, 
+				"moeda":568, "dados_moeda":{
+					"id":568, "ds_descricao":"R$"
+				}
+			}
+		}
+	}, 
+	"dados_nota_fiscal":null, 
+	"numero_de_executores":1, 
+	"executores":[{
+		"id":4429, 
+		"ds_nome":"Dr. Igor Marijuschkin"
+	}], 
+	"moeda_estudo":"R$"
+}
